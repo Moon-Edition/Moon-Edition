@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moon Edition | Sleep softly. Dream gently.</title>
+<style>
+:root{--navy:#071426;--navy2:#10243e;--gold:#d8b56d;--cream:#f6f1e8;--ink:#172338;--muted:#aeb8c6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink)}
+header{background:var(--navy);color:#fff;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b99655}
+.brand{font-size:25px;letter-spacing:4px;color:var(--gold)}nav a{color:#e9e4db;text-decoration:none;margin-left:25px;font:13px Arial,sans-serif;letter-spacing:1px}
+.hero{background:radial-gradient(ellipse at 72% 48%,#1e3a5c 0,#0b1b30 42%,#061222 78%);color:#fff;min-height:590px;padding:75px 7%;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.eyebrow{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(46px,6vw,76px);line-height:1.02;font-weight:normal;margin:20px 0}
+.hero p{color:#d5dce5;font:16px/1.8 Arial,sans-serif;max-width:480px}
+.btn{display:inline-block;background:var(--gold);color:#101b2b;padding:15px 25px;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;margin-top:18px;border:0;cursor:pointer}
+.visual{min-height:360px;display:flex;align-items:center;justify-content:center;position:relative}
+.moon{position:absolute;width:300px;height:300px;border:1px solid #b9965566;border-radius:50%;box-shadow:0 0 70px #d8b56d18}
+.mask{position:relative;width:min(440px,90%);height:190px;filter:drop-shadow(0 22px 20px #0009)}
+.mask-main{position:absolute;left:19%;right:19%;top:28px;height:135px;background:linear-gradient(145deg,#253e60,#09172b 65%,#1d3451);border:2px solid #c8a76b;border-radius:48% 48% 42% 42% / 40% 40% 58% 58%;z-index:2}
+.wing{position:absolute;top:43px;width:34%;height:108px;background:linear-gradient(145deg,#304c70,#0b1b30 75%);border:2px solid #c8a76b}
+.wing.left{left:0;clip-path:polygon(0 0,100% 12%,88% 100%,23% 82%);border-radius:55% 8% 55% 35%;transform:rotate(-7deg)}
+.wing.right{right:0;clip-path:polygon(0 12%,100% 0,77% 82%,12% 100%);border-radius:8% 55% 35% 55%;transform:rotate(7deg)}
+.mask-main:after{content:"";position:absolute;left:33%;right:33%;bottom:-2px;height:27px;border-bottom:2px solid #d8b56d;border-radius:0 0 50% 50%}
+.stitch{position:absolute;left:25%;right:25%;top:49px;height:90px;border:1px solid #d8b56d88;border-radius:50%;z-index:3}
+.serial{position:absolute;bottom:0;left:50%;transform:translateX(-50%);color:var(--gold);font:10px Arial,sans-serif;letter-spacing:2px;z-index:4;white-space:nowrap}
+.section{padding:80px 7%;text-align:center}.section h2{font-size:40px;font-weight:normal;margin:12px 0 18px}.intro{font:15px/1.8 Arial,sans-serif;color:#647084;max-width:650px;margin:0 auto 38px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left}
+.feature{background:#fff;padding:28px;border:1px solid #e6dece}.feature .num{color:#b18c4d;font-size:13px;letter-spacing:2px}.feature h3{font-size:22px;font-weight:normal}.feature p{font:14px/1.7 Arial,sans-serif;color:#687386}
+.gift{background:var(--navy);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;text-align:left}
+.gift p{font:15px/1.8 Arial,sans-serif;color:#cbd3dd}.gift-art{border:1px solid #b9965577;padding:35px;text-align:center;background:linear-gradient(140deg,#132b48,#071426)}
+.box-art{margin:auto;width:220px;height:150px;background:linear-gradient(135deg,#172e4c,#09172b);border:1px solid var(--gold);box-shadow:12px 14px 0 #030b16;display:flex;align-items:center;justify-content:center;color:var(--gold);letter-spacing:4px;font-size:22px}
+.price{font-size:34px;color:var(--gold);margin:20px 0 5px}
+.order{max-width:650px;margin:auto;text-align:left;background:#fff;padding:35px;border:1px solid #e6dece}
+label{display:block;font:13px Arial,sans-serif;margin:17px 0 7px}input,select,textarea{width:100%;padding:13px;border:1px solid #d8d2c7;background:#fcfbf8;font:14px Arial,sans-serif}
+.note{font:12px/1.6 Arial,sans-serif;color:#788292;margin-top:15px}
+footer{background:#050f1d;color:#aeb8c6;text-align:center;padding:30px;font:12px Arial,sans-serif;letter-spacing:1px}
+@media(max-width:760px){header{display:block;text-align:center}nav{margin-top:18px}nav a{margin:0 8px}.hero,.gift{grid-template-columns:1fr}.hero{padding-top:55px}.visual{min-height:280px}.features{grid-template-columns:1fr}.section{padding:60px 6%}}
+</style>
+</head>
+<body>
+<header><div class="brand">MOON EDITION</div><nav><a href="#story">THE DESIGN</a><a href="#gift">THE GIFT SET</a><a href="#order">ORDER</a></nav></header>
+<main>
+<section class="hero">
+ <div><div class="eyebrow">A limited-edition sleep experience</div><h1>Sleep softly.<br><span style="color:var(--gold)">Dream gently.</span></h1>
+ <p>Meet Moon Edition: a premium sleep mask designed to stand out. A distinctive swept-wing silhouette, thoughtful comfort details and a gift-ready presentation.</p>
+ <a class="btn" href="#order">Register your interest</a></div>
+ <div class="visual"><div class="moon"></div><div class="mask"><div class="wing left"></div><div class="wing right"></div><div class="mask-main"></div><div class="stitch"></div><div class="serial">MOON EDITION · NO. 001 / 500</div></div></div>
+</section>
+<section class="section" id="story"><div class="eyebrow">Made to be recognised</div><h2>More than a sleep mask</h2><p class="intro">A recognisable shape with comfort-led details, created for restful nights at home and away.</p>
+<div class="features">
+ <article class="feature"><div class="num">01 / SIGNATURE SHAPE</div><h3>Swept-wing design</h3><p>Distinctive curved side extensions give Moon Edition its recognisable silhouette — not a plain oval mask.</p></article>
+ <article class="feature"><div class="num">02 / THOUGHTFUL COMFORT</div><h3>Padded crescent panel</h3><p>A padded crescent back panel is designed to spread pressure behind the head.</p></article>
+ <article class="feature"><div class="num">03 / GIFT-READY</div><h3>A special unboxing</h3><p>Planned as a numbered gift set with a midnight-blue box, matching pouch and message card.</p></article>
+</div></section>
+<section class="section gift" id="gift">
+ <div><div class="eyebrow">The Moon Edition set</div><h2>A little luxury for rest</h2><p>The planned gift set brings together the winged sleep mask, a matching pouch and a presentation card, packed in a midnight-blue gift box.</p><div class="price">£20–£25</div><p style="font-size:12px;color:#aeb8c6">Planned price range — final price to be confirmed.</p><a class="btn" href="#order">Ask about the first edition</a></div>
+ <div class="gift-art"><div class="box-art">MOON<br>EDITION</div><p style="color:var(--gold);font-size:12px;letter-spacing:2px;margin-top:25px">NO. 001 OF 500 · FIRST EDITION CONCEPT</p></div>
+</section>
+<section class="section" id="order"><div class="eyebrow">Be first to hear</div><h2>Register your interest</h2><p class="intro">The first batch is still being developed. Leave your details to ask about availability and the launch.</p>
+<form class="order" id="interestForm">
+ <label for="customer">Your name</label><input id="customer" name="customer" required placeholder="Your name">
+ <label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com">
+ <label for="quantity">How many sets are you interested in?</label><select id="quantity" name="quantity"><option>1 gift set</option><option>2 gift sets</option><option>3 gift sets</option><option>4 or more gift sets</option></select>
+ <label for="message">Message (optional)</label><textarea id="message" name="message" rows="3" placeholder="Any questions about Moon Edition?"></textarea>
+ <button class="btn" type="submit">Send interest request</button>
+ <p class="note">Demo website: this form is not connected to an order system yet. Before publishing, replace the example email address in the website code with the business email that should receive enquiries, and connect a secure checkout for payments. No payment is taken on this page.</p>
+</form></section>
+</main>
+<footer>MOON EDITION · SLEEP SOFTLY. DREAM GENTLY.</footer>
+<script>
+document.getElementById('interestForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const f=new FormData(this);
+ const subject=encodeURIComponent('Moon Edition – customer interest');
+ const body=encodeURIComponent('Name: '+f.get('customer')+'\\nEmail: '+f.get('email')+'\\nQuantity: '+f.get('quantity')+'\\nMessage: '+f.get('message'));
+ window.location.href='mailto:kamarajallohmohamedhadi@gmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body></html>
